@@ -1,0 +1,239 @@
+Geometry adapted from the LDraw Parts Library, release 2303, via LeoCAD.
+https://library.ldraw.org/
+Creative Commons Attribution 2.0 and 4.0, as specified by each contributor.
+https://creativecommons.org/licenses/by/2.0/
+https://creativecommons.org/licenses/by/4.0/
+Adaptations include instancing, transformed coordinates, reduced precision and simplified rectangular elements.
+
+41539.dat – Martin G Cormier
+stud4.dat – James Jessiman
+4-4edge.dat – James Jessiman
+4-4cyli.dat – James Jessiman
+4-4ring3.dat – James Jessiman
+box5.dat – James Jessiman
+stud.dat – James Jessiman
+4-4disc.dat – James Jessiman
+3031.dat – James Jessiman
+3035.dat – James Jessiman
+2456.dat – James Jessiman
+3009.dat – James Jessiman
+s/3009s01.dat – James Jessiman
+stud3.dat – James Jessiman
+3010.dat – James Jessiman
+s/3010s01.dat – Tony Hafner [hafhead]
+box4t.dat – Tore Eriksson [Tore_Eriksson]
+3001.dat – James Jessiman
+s/3001s01.dat – James Jessiman
+box3u2p.dat – Niels Karsdorp [nielsk]
+3622.dat – James Jessiman
+s/3622s01.dat – Andy Westrate [westrate]
+11477.dat – Owen Burgoyne [C3POwen]
+s/11477s01.dat – Owen Burgoyne [C3POwen]
+rect.dat – James Jessiman
+box2-7.dat – Guy Vivan [guyvivan]
+recte3.dat – Steffen [Steffen]
+1-4cyls2.dat – Chris Dee [cwdee]
+2-4edge.dat – James Jessiman
+2-4chrd.dat – Philippe Hurbain [Philo]
+2-4ndis.dat – James Jessiman
+box2-9.dat – Mark Kennedy [mkennedy]
+box4-1.dat – Tore Eriksson [Tore_Eriksson]
+box2-5.dat – Steffen [Steffen]
+rect3.dat – Mark Kennedy [mkennedy]
+48/1-8chrd.dat – Guy Vivan [guyvivan]
+48/1-8edge.dat – [PTadmin]
+48/1-8cyli.dat – Steve Bliss [sbliss]
+2431.dat – Santeri Piippo [arezey]
+s/2431s01.dat – Santeri Piippo [arezey]
+box4.dat – James Jessiman
+15068.dat – Owen Burgoyne [C3POwen]
+s/15068s01.dat – Owen Burgoyne [C3POwen]
+stud3a.dat – James Jessiman
+4-4cylse.dat – Joerg Sommerer [Brickaneer]
+4-4cyls.dat – Donald Sutter [technog]
+3-16ndis.dat – Guy Vivan [guyvivan]
+3-16edge.dat – Donald Sutter [technog]
+3-16cys2.dat – Donald Sutter [technog]
+3-16chrd.dat – Niels Karsdorp [nielsk]
+box2-11.dat – Steffen [Steffen]
+box4-2p.dat – Guy Vivan [guyvivan]
+recte4.dat – Steffen [Steffen]
+rect2p.dat – Donald Sutter [technog]
+3068b.dat – Damien Guichard [BrickCaster]
+s/3068bs01.dat – Damien Guichard [BrickCaster]
+3002.dat – James Jessiman
+s/3002s01.dat – James Jessiman
+3008.dat – James Jessiman
+s/3008s01.dat – Andy Westrate [westrate]
+3003.dat – James Jessiman
+s/3003s01.dat – Steffen [Steffen]
+s/3003s02.dat – Owen Burgoyne [C3POwen]
+stug-2x2.dat – Steffen [Steffen]
+3004.dat – James Jessiman
+s/3004s01.dat – James Jessiman
+3005.dat – James Jessiman
+s/3005s01.dat – John Riley [jriley]
+3070b.dat – Chris Dee [cwdee]
+s/3070bs01.dat – Chris Dee [cwdee]
+3069b.dat – Santeri Piippo [arezey]
+s/3069bs01.dat – Santeri Piippo [arezey]
+3460.dat – James Jessiman
+3795.dat – James Jessiman
+3710.dat – James Jessiman
+3623.dat – James Jessiman
+s/3623s01.dat – Massimo Maso [Sirio]
+stug-1x3.dat – Steffen [Steffen]
+3023b.dat – James Jessiman
+s/3023bs01.dat – Massimo Maso [Sirio]
+stug-1x2.dat – Steffen [Steffen]
+3024.dat – James Jessiman
+s/3024s01.dat – Tore Eriksson [Tore_Eriksson]
+22885.dat – Owen Burgoyne [C3POwen]
+box3u4a.dat – Niels Karsdorp [nielsk]
+box3u6.dat – William Howard [WilliamH]
+stug2-2x2.dat – Steffen [Steffen]
+stud2.dat – James Jessiman
+4-4ring2.dat – James Jessiman
+3020.dat – James Jessiman
+3022.dat – James Jessiman
+3021.dat – James Jessiman
+3666.dat – James Jessiman
+s/3666s01.dat – Massimo Maso [Sirio]
+stug3-1x5.dat – Steffen [Steffen]
+stug-1x6.dat – Steffen [Steffen]
+60474.dat – Alex Taylor [anathema]
+s/60474s01.dat – Alex Taylor [anathema]
+1-8ring3.dat – Paul Easter [pneaster]
+48/1-8ring1.dat – Alex Taylor [anathema]
+48/1-8ring8.dat – Philippe Hurbain [Philo]
+48/1-12edge.dat – Andy Westrate [westrate]
+48/1-48rin9.dat – Alex Taylor [anathema]
+48/1-48edge.dat – Alex Taylor [anathema]
+48/1-8ring4.dat – Alex Taylor [anathema]
+1-8edge.dat – James Jessiman
+48/1-12cyli.dat – Andy Westrate [westrate]
+1-8cyli.dat – James Jessiman
+1-4cyli.dat – James Jessiman
+1-4ring3.dat – Karim Nassar
+1-4edge.dat – James Jessiman
+box4-7a.dat – Manfred Moolhuysen
+48/4-4aring.dat – Philippe Hurbain [Philo]
+stud18a.dat – Magnus Forsberg [MagFors]
+4-4ring7.dat – James Jessiman
+1-8ring6.dat – Paul Easter [pneaster]
+t16o1429.dat – Magnus Forsberg [MagFors]
+1-4ndis.dat – James Jessiman
+1-4disc.dat – James Jessiman
+2-8sphe.dat – James Jessiman
+1-8sphe.dat – James Jessiman
+27925.dat – Philippe Hurbain [Philo]
+s/27925s01.dat – Gerald Lasser [GeraldLasser]
+1-4cylo.dat – Max Martin Richter [MMR1988]
+1-4tang.dat – Andy Westrate [westrate]
+1-4rin20.dat – Philippe Hurbain [Philo]
+48/1-12cylo.dat – Max Martin Richter [MMR1988]
+48/1-12chrd.dat – Andy Westrate [westrate]
+48/1-12ring39.dat – Max Martin Richter [MMR1988]
+48/1-24cylo.dat – Max Martin Richter [MMR1988]
+48/1-24edge.dat – Niels Bugge [SirBugge]
+48/1-24cyli.dat – Niels Karsdorp [nielsk]
+48/1-24chrd.dat – Alex Taylor [anathema]
+1-4ring1.dat – Chris Dee [cwdee]
+48/1-4aring.dat – Max Martin Richter [MMR1988]
+18674.dat – Philippe Hurbain [Philo]
+s/15535s02.dat – Max Martin Richter [MMR1988]
+1-8cylo.dat – Tim Gould [timgould]
+rect1.dat – Chris Dee [cwdee]
+1-8ring8.dat – Paul Easter [pneaster]
+1-8rin18.dat – John Riley [jriley]
+1-8rin19.dat – John Riley [jriley]
+stud2a.dat – James Jessiman
+4-4ring1.dat – James Jessiman
+4-4ring4.dat – James Jessiman
+6141.dat – James Jessiman
+4-4cylo.dat – Mark Kennedy [mkennedy]
+43898.dat – John Riley [jriley]
+s/43898s01.dat – John Riley [jriley]
+48/4-4cyli.dat – Paul Easter [pneaster]
+48/1-4cyli.dat – Manfred Moolhuysen
+48/4-4edge.dat – Paul Easter [pneaster]
+48/1-4edge.dat – Manfred Moolhuysen
+48/4-4rin13.dat – Mark Kennedy [mkennedy]
+48/4-4rin14.dat – Guy Vivan [guyvivan]
+48/4-4con1.dat – Niels Karsdorp [nielsk]
+48/4-4con2.dat – Niels Karsdorp [nielsk]
+48/4-4con12.dat – Guy Vivan [guyvivan]
+48/4-4con9.dat – Alex Taylor [anathema]
+98138pz0.dat – Merlijn Wissink [legolijntje]
+s/98138s01.dat – Magnus Forsberg [MagFors]
+s/98138s02.dat – Magnus Forsberg [MagFors]
+stud4o.dat – Magnus Forsberg [MagFors]
+4-4cylc.dat – Alex Taylor [anathema]
+4-4ring8.dat – Steffen [Steffen]
+4-4ring9.dat – John Riley [jriley]
+s/98138pz0s01.dat – Vincent Messenet [Cheenzo]
+4-4ering.dat – Philippe Hurbain [Philo]
+1-16chrd.dat – Philippe Hurbain [Philo]
+empty.dat – Steffen [Steffen]
+15573.dat – Magnus Forsberg [MagFors]
+39739.dat – Philippe Hurbain [Philo]
+s/39739s01.dat – Philippe Hurbain [Philo]
+2-4cylo.dat – Max Martin Richter [MMR1988]
+2-4cyli.dat – James Jessiman
+1-4ering.dat – Steffen [Steffen]
+2-4ring6.dat – Niels Karsdorp [nielsk]
+1-4chrd.dat – Tony Hafner [hafhead]
+1126.dat – Magnus Forsberg [MagFors]
+s/1126s01.dat – Magnus Forsberg [MagFors]
+2-4ring2.dat – Chris Dee [cwdee]
+2-4ring9.dat – Guy Vivan [guyvivan]
+box3u8p.dat – James Jessiman
+box2-9p.dat – Ronald Vallenduuk [Duq]
+15712.dat – Magnus Forsberg [MagFors]
+1-16ndis.dat – Niels Karsdorp [nielsk]
+5-8cylo.dat – J.C. Tchang [tchang]
+5-8edge.dat – Mark Kennedy [mkennedy]
+5-8cyli.dat – Mark Kennedy [mkennedy]
+63965a.dat – N. W. Perry [Plastikean]
+11211.dat – Magnus Forsberg [MagFors]
+4-4ndis.dat – James Jessiman
+98138.dat – Magnus Forsberg [MagFors]
+61485.dat – Santeri Piippo [arezey]
+4-4rin15.dat – Mark Kennedy [mkennedy]
+2-4cylc.dat – Alex Taylor [anathema]
+2-4disc.dat – James Jessiman
+48/4-4rin22.dat – Philippe Hurbain [Philo]
+63864.dat – Tim Gould [timgould]
+s/63864s01.dat – Ulrich RÃ¶der [UR]
+3941.dat – James Jessiman
+s/3941s01.dat – Gerald Lasser [GeraldLasser]
+stud4a.dat – James Jessiman
+axlehol3.dat – James Jessiman
+axlehole.dat – James Jessiman
+axl5hol9.dat – Magnus Forsberg [MagFors]
+axl5ho10.dat – Magnus Forsberg [MagFors]
+1-8chrd.dat – Andy Westrate [westrate]
+axl5hol8.dat – Magnus Forsberg [MagFors]
+axlehol2.dat – James Jessiman
+stug10-2x2.dat – Magnus Forsberg [MagFors]
+stud10.dat – Orion Pobursky [OrionP]
+3-4cyli.dat – James Jessiman
+3-4edge.dat – James Jessiman
+3-4disc.dat – James Jessiman
+85984.dat – Magnus Forsberg [MagFors]
+s/85984s01.dat – Magnus Forsberg [MagFors]
+3958.dat – James Jessiman
+stug-6x6.dat – Tore Eriksson [Tore_Eriksson]
+stug-3x3.dat – Steve Bliss [sbliss]
+stug4-5x5.dat – Steffen [Steffen]
+stug4-4x4.dat – Steffen [Steffen]
+stug4-2x2.dat – Steffen [Steffen]
+stug4-1x4.dat – Steffen [Steffen]
+stug4-1x5.dat – Steffen [Steffen]
+3942c.dat – Michael Heidemann [mikeheide]
+4-4con1.dat – Steve Bliss [sbliss]
+87087.dat – James Shields [lostcarpark]
+11609.dat – Philippe Hurbain [Philo]
+s/11609s01.dat – Philippe Hurbain [Philo]
+24866.dat – Philippe Hurbain [Philo]
+s/24866s01.dat – Philippe Hurbain [Philo]

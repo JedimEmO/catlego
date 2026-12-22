@@ -1,0 +1,8 @@
+.codex-attachments/
+__pycache__/
+node_modules/
+dist/
+# Local model experiments, shopping lists and exports
+/output/*
+!/output/Winter-Hollow.mpd
+/MODELS.md

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#281713" />
+    <meta
+      name="description"
+      content="Et lite julekort fra Filidor, Firuze og Tor Erik. Se oss bli til, kloss for kloss."
+    />
+    <link rel="icon" href="./paw.svg" type="image/svg+xml" />
+    <link rel="author" type="text/plain" href="./credits.txt" />
+    <title>God jul fra Filidor, Firuze og Tor Erik</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main id="card">
+      <canvas id="cabin" aria-hidden="true"></canvas>
+      <canvas id="dust" aria-hidden="true"></canvas>
+      <header>
+        <div class="greeting">
+          <svg class="spark left" viewBox="0 0 95 85" aria-hidden="true">
+            <g fill="currentColor">
+              <path d="M56 16Q58 46 77 47Q58 49 56 78Q54 49 35 47Q54 46 56 16Z" />
+              <path d="M21 5Q22 20 32 21Q22 22 21 36Q20 22 10 21Q20 20 21 5Z" />
+              <circle cx="15" cy="61" r="2.4" />
+              <circle cx="76" cy="13" r="2.1" />
+            </g>
+          </svg>
+          <h1>God jul</h1>
+          <svg class="spark right" viewBox="0 0 95 85" aria-hidden="true">
+            <g fill="currentColor">
+              <path d="M32 2Q34 31 53 33Q34 35 32 64Q30 35 11 33Q30 31 32 2Z" />
+              <path d="M71 44Q72 59 82 60Q72 61 71 75Q70 61 60 60Q70 59 71 44Z" />
+              <circle cx="73" cy="19" r="2.4" />
+              <circle cx="15" cy="72" r="2.1" />
+            </g>
+          </svg>
+        </div>
+        <p>Hilsen Filidor, Firuze og Tor Erik</p>
+      </header>
+
+      <div id="player">
+        <button id="music" aria-pressed="false" aria-label="Musikk">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 18V6l12-3v12M8 10l12-3" />
+            <ellipse cx="5" cy="18.5" rx="3" ry="2.5" />
+            <ellipse cx="17" cy="15.5" rx="3" ry="2.5" />
+          </svg>
+          <span>Musikk</span><i aria-hidden="true"></i>
+        </button>
+
+        <label id="choose" title="Velg julesang">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+          <select id="song" aria-label="Velg julesang"></select>
+        </label>
+      </div>
+      <div
+        id="stage"
+        tabindex="0"
+        role="group"
+        aria-label="Tre katter i byggeklosser. Bruk piltastene for å snu dem og Hjem for å se dem forfra."
+      >
+        <div class="shadow"></div>
+        <img
+          id="poster"
+          alt="Firuze steller øret til Filidor mens Tor Erik slapper av ved siden av dem."
+          src="./cats.webp"
+          draggable="false"
+          fetchpriority="high"
+        />
+        <div class="firelight"></div>
+        <canvas id="model" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="build">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 4a2 2 0 0 1 3-1.7l13 8a2 2 0 0 1 0 3.4l-13 8A2 2 0 0 1 5 20Z" />
+          </svg>
+          <span>Bygg julekortet</span>
+        </button>
+        <div id="transport" hidden>
+          <button id="pause" aria-label="Pause">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5v14m8-14v14" stroke-width="4" />
+            </svg>
+          </button>
+          <div class="timeline">
+            <label for="position" id="counter">0 av 4 794 klosser</label>
+            <input
+              id="position"
+              type="range"
+              min="0"
+              max="1000"
+              value="0"
+              aria-label="Byggefremdrift"
+            />
+          </div>
+          <button id="finish" aria-label="Vis ferdig julekort" title="Vis ferdig julekort">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 5l10 7-10 7Z" fill="currentColor" />
+              <path d="M19 5v14" stroke-width="2.5" />
+            </svg>
+          </button>
+        </div>
+        <div id="drag">
+          <svg viewBox="0 0 26 20" aria-hidden="true">
+            <path d="M8 6C-1 8-1 14 13 14S27 8 18 6m-8 5 3 3-3 3" />
+          </svg>
+          <span>Dra for å snu</span>
+        </div>
+        <button id="front" hidden>Vis forfra</button>
+      </div>
+      <button id="expand" aria-label="Fullskjerm" title="Fullskjerm">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5" />
+        </svg>
+      </button>
+      <span id="notice" role="status" hidden></span>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
