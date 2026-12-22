@@ -1,3 +1,4 @@
+import { orbitCamera } from './framing'
 import { assembly, duration } from './assembly'
 import { flicker } from './cabin'
 import * as T from 'three'
@@ -81,11 +82,7 @@ export async function createScene(canvas: HTMLCanvasElement) {
     !!debug && /swiftshader|llvmpipe|software/i.test(gl.getParameter(debug.UNMASKED_RENDERER_WEBGL))
   const stage = new T.Scene()
   const model = new T.Group()
-  const camera = new T.PerspectiveCamera(17, 1, 10, 500)
-  const target = new T.Vector3(0, 21.5, 0)
-  const radius = (new T.Vector3(-5.8, 17.25 - (21.5 * 20) / 71, 72).length() * 71) / 20
-  const elevation = Math.asin(((17.25 * 71) / 20 - 21.5) / radius)
-  const azimuth = Math.atan2(-5.8, 72)
+  const orbit = orbitCamera()
   const light = new T.DirectionalLight(0xffe9d7, 1.91)
   light.position.set(-48, 88, 63)
   light.shadow.mapSize.set(1024, 1024)
@@ -168,33 +165,27 @@ export async function createScene(canvas: HTMLCanvasElement) {
       staticMotion = reduced
     }
     const wide = 1 - T.MathUtils.smoothstep(time, 39.02, duration)
-    const zoom = Math.max(1.23, (186 * canvas.parentElement!.clientWidth) / (innerWidth * 98))
-    target.y = 21.5 + wide * (zoom > 1.55 ? 4 : 2)
-    const a = azimuth * (1 - wide) + turn,
-      b = elevation + tilt + wide * 0.29
-    const distance =
-      radius *
-      (1 + wide * (zoom - 1) + 0.24 * Math.abs(Math.sin(tilt)) + 0.075 * Math.abs(Math.sin(turn)))
-    camera.position
-      .set(Math.sin(a) * Math.cos(b), Math.sin(b), Math.cos(a) * Math.cos(b))
-      .multiplyScalar(distance)
-      .add(target)
-    camera.lookAt(target)
+    const a = orbit.frame(turn, tilt, wide)
     hearth.position.set(-Math.cos(a), 0.28, Math.sin(a) - 0.18)
     hearth.intensity = 0.46 + 1.19 * flicker(reduced ? 0 : performance.now() / 1000)
-    renderer.render(stage, camera)
+    renderer.render(stage, orbit.camera)
     return count
   }
 
-  function size() {
+  function size(header: Element, controls: Element) {
     const w = canvas.clientWidth,
       h = canvas.clientHeight
     const ratio = Math.min(devicePixelRatio, fast ? 1.15 : 2, 2350 / w)
     renderer.setSize(Math.round(w * ratio), Math.round(h * ratio), false)
-    camera.aspect = w / h
-    camera.fov = (2 * Math.atan((56 * 0.7) / radius) * 180) / Math.PI
-    camera.updateProjectionMatrix()
+    const rect = canvas.getBoundingClientRect()
+    const center = rect.top + rect.height / 2
+    orbit.resize(
+      rect.width,
+      rect.height,
+      document.documentElement.clientWidth,
+      center - header.getBoundingClientRect().bottom,
+      controls.getBoundingClientRect().top - center,
+    )
   }
-  size()
   return { draw, size, total: pieces.length }
 }

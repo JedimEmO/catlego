@@ -102,10 +102,18 @@ const ready = import('./scene')
   .then(({ createScene }) => createScene(el('model')))
   .then((result) => {
     scene = result
-    new ResizeObserver(() => {
-      result.size()
+    const header = document.querySelector('header')!
+    const controls = document.querySelector('.controls')!
+    const resize = () => {
+      result.size(header, controls)
       drawLater()
-    }).observe(stage)
+    }
+    resize()
+    const observer = new ResizeObserver(resize)
+    observer.observe(stage)
+    observer.observe(el('card'))
+    observer.observe(header)
+    observer.observe(controls)
     return true
   })
   .catch((err) => {
